@@ -2,15 +2,6 @@
 
 ![Demo App](/mobile/assets/images/screenshot-for-readme.png)
 
-## 🎯 What You'll Build
-
-This is a true **full‑stack** project—not just a pretty UI.
-
-✅ Works on **real devices & simulators** (Android / iOS)  
-
-
-
----
 
 ## 🧑‍🍳 App Features Overview
 
@@ -59,4 +50,3 @@ npm install
 npx expo
 ```
 
-👨‍💻 Author Amine Ould Medjeber Full-Stack Developer | Node.js • React • MongoDB • Express.js 📧 [ouldmedjeberamine@gmail.com] 🌐 [www.linkedin.com/in/amine-medjeber]
